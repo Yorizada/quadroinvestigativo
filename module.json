@@ -1,0 +1,15 @@
+{
+  "id": "quadro-investigativo",
+  "title": "Quadro Investigativo",
+  "description": "Quadro investigativo dentro do Foundry: cards de anotações, ligações entre evidências e imagens.",
+  "version": "0.1.0",
+  "compatibility": {
+    "minimum": "13",
+    "verified": "14"
+  },
+  "authors": [
+    { "name": "Yuri" }
+  ],
+  "esmodules": ["scripts/main.js"],
+  "styles": ["styles/quadro.css"]
+}

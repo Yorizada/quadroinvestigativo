@@ -1,0 +1,124 @@
+.quadro-investigativo .window-content {
+  padding: 0;
+  overflow: hidden;
+}
+
+.quadro-investigativo .qi-root {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.quadro-investigativo .qi-toolbar {
+  display: flex;
+  gap: 8px;
+  padding: 6px 8px;
+  background: #1d2522;
+  border-bottom: 1px solid #0e1311;
+}
+
+.quadro-investigativo .qi-toolbar button {
+  width: auto;
+  margin: 0;
+  padding: 0 12px;
+  line-height: 28px;
+}
+
+.quadro-investigativo .qi-viewport {
+  flex: 1;
+  overflow: auto;
+  background: #2b3a33;
+}
+
+.quadro-investigativo .qi-surface {
+  position: relative;
+  width: 3200px;
+  height: 2200px;
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.035) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.035) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+.quadro-investigativo .qi-card {
+  position: absolute;
+  width: 230px;
+  display: flex;
+  flex-direction: column;
+  background: #e9e0c9;
+  color: #211d17;
+  border-radius: 2px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.45);
+}
+
+.quadro-investigativo .qi-card-header {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  height: 22px;
+  padding: 0 4px;
+  background: #cfc4a6;
+  cursor: grab;
+  touch-action: none;
+}
+
+.quadro-investigativo .qi-card-header:active {
+  cursor: grabbing;
+}
+
+.quadro-investigativo .qi-card-delete {
+  width: 20px;
+  height: 18px;
+  margin: 0;
+  padding: 0;
+  line-height: 18px;
+  border: none;
+  background: transparent;
+  color: #5a4f3a;
+  cursor: pointer;
+}
+
+.quadro-investigativo .qi-card-delete:hover {
+  color: #a3262a;
+}
+
+.quadro-investigativo .qi-card-title,
+.quadro-investigativo .qi-card-body {
+  box-sizing: border-box;
+  width: 100%;
+  margin: 0;
+  border: none;
+  border-radius: 0;
+  background: transparent;
+  color: #211d17;
+  font-family: Georgia, "Times New Roman", serif;
+  box-shadow: none;
+}
+
+.quadro-investigativo .qi-card-title {
+  height: auto;
+  padding: 8px 10px 4px;
+  font-size: 16px;
+  font-weight: bold;
+  border-bottom: 1px solid rgba(33, 29, 23, 0.2);
+}
+
+.quadro-investigativo .qi-card-body {
+  min-height: 110px;
+  padding: 8px 10px 10px;
+  font-size: 14px;
+  line-height: 1.4;
+  resize: vertical;
+}
+
+.quadro-investigativo .qi-card-title:focus,
+.quadro-investigativo .qi-card-body:focus {
+  outline: 2px solid #a3262a;
+  outline-offset: -2px;
+  box-shadow: none;
+}
+
+.quadro-investigativo .qi-card-title::placeholder,
+.quadro-investigativo .qi-card-body::placeholder {
+  color: rgba(33, 29, 23, 0.45);
+}
